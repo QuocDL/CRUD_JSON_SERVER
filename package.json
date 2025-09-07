@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "name": "crud",
+  "version": "1.0.0",
+  "description": "bai_tap_ve_nha_CRUD",
+  "main": "index.js",
+  "scripts": {
+    "dev": "json-server -w db.json -p 3000"
+  },
+  "author": "",
+  "license": "ISC"
+}
